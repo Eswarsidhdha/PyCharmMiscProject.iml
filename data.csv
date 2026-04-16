@@ -1,0 +1,4 @@
+id,name,age,phone,email,gender,city,interests
+1,eswar,18,8121999368,eswarsidhdha@gmail.com,male,vijayawada,"['cricket', 'music']"
+2,anuu,18,9493387384,anuuu@gmail.com,male,tenali,['cricket']
+3,eswar,18,1234567890,eswarsidhdha@gmail.com,male,vijayawada,['cricket']

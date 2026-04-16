@@ -1,0 +1,39 @@
+[
+    {
+        "id": 1,
+        "name": "eswar",
+        "age": 18,
+        "phone": "8121999368",
+        "email": "eswarsidhdha@gmail.com",
+        "gender": "male",
+        "city": "vijayawada",
+        "interests": [
+            "cricket",
+            "music"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "anuu",
+        "age": 18,
+        "phone": "9493387384",
+        "email": "anuuu@gmail.com",
+        "gender": "male",
+        "city": "tenali",
+        "interests": [
+            "cricket"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "eswar",
+        "age": 18,
+        "phone": "1234567890",
+        "email": "eswarsidhdha@gmail.com",
+        "gender": "male",
+        "city": "vijayawada",
+        "interests": [
+            "cricket"
+        ]
+    }
+]
